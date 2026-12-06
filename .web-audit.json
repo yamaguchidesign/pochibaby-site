@@ -1,0 +1,14 @@
+{
+  "baseUrl": "http://127.0.0.1:8798",
+  "productionUrl": "https://yamaguchidesign.github.io/pochibaby-site/",
+  "build": null,
+  "serve": "python3 -m http.server 8798 --bind 127.0.0.1",
+  "testCommand": null,
+  "pages": [
+    {"name": "top", "path": "/index.html", "key": true},
+    {"name": "privacy", "path": "/privacy.html", "key": true}
+  ],
+  "knownExceptions": ["移転用の転送ページ。noindex・即転送はわざと。style.css は旧ページ用の残り（どこからも読まれていない）"],
+  "autoFix": {"neverTouch": []},
+  "reportDir": "docs/audits"
+}
