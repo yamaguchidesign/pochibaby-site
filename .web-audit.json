@@ -24,7 +24,8 @@
   "knownExceptions": [
     "移転用の転送ページ。noindex・即転送はわざと。style.css は旧ページ用の残り（どこからも読まれていない）",
     "shot.mjs のスクショと findings は転送先の kufudesign.com（本番）の中身になる。転送先の指摘は kufudesign-site リポジトリ側の話なので、ここでは直さない",
-    "拡張子なしの /privacy は手元の python http.server では 404 になるが、GitHub Pages では 200（旧アプリが開くのは / と /privacy.html だけ）"
+    "拡張子なしの /privacy は手元の python http.server では 404 になるが、GitHub Pages では 200（旧アプリが開くのは / と /privacy.html だけ）",
+    "転送先の紹介ページは全体が長く（375px 幅・2倍の画素で約 23,800px）、全ページのスクショは Chrome の撮れる高さ（16,384px）を超えた分に同じ画面がくり返し写る。撮り方の限界で、ページの不具合ではない（2026-12-15 に1倍で撮り直して確認）"
   ],
   "autoFix": {
     "neverTouch": []
